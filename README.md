@@ -5,7 +5,7 @@
 Construyo sistemas — multitenant, selfhosted.
 Java · Go · Postgres.
 
-[Portfolio](https://juanrz24.dev) · [LinkedIn](https://www.linkedin.com/in/jose-juan-rios-zavala-456b09361) · [Email](mailto:juancode24@gmail.com) · [X](https://x.com/Jexrz24)
+[Portfolio](https://www.juanrz24.dev) · [LinkedIn](https://www.linkedin.com/in/jose-juan-rios-zavala-456b09361) · [Email](mailto:juancode24@gmail.com) · [X](https://x.com/Jexrz24)
 
 ---
 
